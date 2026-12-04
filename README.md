@@ -6,10 +6,13 @@ Loam is a warm, earth-toned color scheme in six variants: **Dark** and **Light**
 
 ## Screenshorts
 
-![](./img/screenshorts/screenshorts1.png)
-![](./img/screenshorts/screenshorts2.png)
-![](./img/screenshorts/screenshorts3.png)
-
+<table>
+  <tr>
+    <td><img src="./img/screenshorts/screenshorts1.png" width="100%"></td>
+    <td><img src="./img/screenshorts/screenshorts2.png" width="100%"></td>
+    <td><img src="./img/screenshorts/screenshorts3.png" width="100%"></td>
+  </tr>
+</table>   
 
 ## Variants at a Glance
 
