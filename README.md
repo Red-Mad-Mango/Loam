@@ -1,4 +1,4 @@
-<p align="center"><img src="./img/LOAM.png"></p>
+<p align="center"><img src="./img/Loam-Logo.png"></p>
 
 # Loam Theme
 
