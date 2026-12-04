@@ -4,6 +4,13 @@
 
 Loam is a warm, earth-toned color scheme in six variants: **Dark** and **Light** modes, each with **Default (Medium)**, **Soft** (low contrast), and **Hard** (high contrast). Each variant has a base palette and a bright palette. The base palette is the main set of colors, and the bright palette is a lifted version for emphasis and readability. The scheme is inspired by Gruvbox, and its brown backgrounds and warm accents are meant to reduce blue light.
 
+## Screenshorts
+
+![](./img/screenshorts/screenshorts1.png)
+![](./img/screenshorts/screenshorts2.png)
+![](./img/screenshorts/screenshorts3.png)
+
+
 ## Variants at a Glance
 
 | Variant | Mode | Contrast | Best for |
